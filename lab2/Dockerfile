@@ -13,7 +13,7 @@ COPY . .
 
 # Сборка (указываем папку lab2 как источник)
 RUN rm -rf build && \
-    cmake -S lab2 -B build && \
+    cmake -S . -B build && \
     cmake --build build --target matrix_calculator
 
 # Финальный минимальный образ
